@@ -1,0 +1,1 @@
+we use git pull when we need to update our repo with all of the changes we made locally or changes made by other devolpers typacally used when updating our main branch.
