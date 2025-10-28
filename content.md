@@ -1,0 +1,1 @@
+We use branches when we have to diverge from main branch to continue working without affecting the masin brach
